@@ -23,7 +23,7 @@ This project implements a SystemVerilog-based verification environment for the C
 - Register configs/resets.
 - Invariants (IN = OUT + DROPPED).
 
-![VPlan](docs/Final Project/OfirKabel_FinalPro/Vplan_flow_diagram.png)
+![VPlan](docs/Final%20Project/OfirKabel_FinalPro/Vplan_flow_diagram.png)
 
 ## UVM Components
 - **Transactions**: `MyStreamTxn.sv` (packets), `MyRegTxn.sv` (reg bus).
