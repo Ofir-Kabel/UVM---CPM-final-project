@@ -1,0 +1,1 @@
+C:/questasim64_2025.1_2/win64/VisualizerRls/bin/viscom.exe -nolock -quiet -jmem_size 91128096 +acc=nprclp -fsmdebug -L design_work -o tb_top_opt work.tb_top +__betafsm

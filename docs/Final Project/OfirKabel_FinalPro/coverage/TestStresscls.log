@@ -1,0 +1,69 @@
+# vsim -classdebug tb_top_opt -voptargs="+acc" -sv_seed 1 -L design_work "+UVM_TESTNAME=TestStresscls" "+UVM_VERBOSITY=UVM_MEDIUM" "+UVM_NO_RELNOTES" "+UVM_NO_WARNINGS" -c -logfile TestStresscls.log -wlf TestStresscls.wlf -do "run -all; quit -f" 
+# Start time: 17:18:58 on Feb 16,2026
+# //  Questa Sim-64
+# //  Version 2025.1_2 win64 Apr  7 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading design_work.InStreamInf(fast)
+# Loading design_work.OutStreamInf(fast)
+# Loading design_work.RegCtrlInf(fast)
+# Loading design_work.top_defs(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading design_work.ral_pkg(fast)
+# Loading work.class_pkg(fast)
+# Loading work.tb_top_sv_unit(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading design_work.InStreamInf_sv_unit(fast)
+# Loading design_work.InStreamInf(fast__2)
+# Loading design_work.OutStreamInf_sv_unit(fast)
+# Loading design_work.OutStreamInf(fast__2)
+# Loading design_work.RegCtrlInf_sv_unit(fast)
+# Loading design_work.RegCtrlInf(fast__2)
+# Loading design_work.cpm(fast)
+# ** Warning: (vsim-8441) Clocking block output m_out_vif.cb_d.out_ready is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /class_pkg::OutputDriver File: ../design/verification/OutputDriver.sv Line: 51
+# ** Warning: (vsim-8441) Clocking block output m_out_vif.cb_d.out_ready is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /class_pkg::OutputDriverStress File: ../design/verification/OutputDriverStress.sv Line: 36
+# Loading C:/questasim64_2025.1_2/uvm-1.1d\win64\uvm_dpi.dll
+# run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_WARNING @ 0.00 ns: reporter [BDTYP] Cannot create a component of type 'TestStresscls' because it is not registered with the factory.
+# UVM_FATAL @ 0.00 ns: reporter [INVTST] Requested test from command line +UVM_TESTNAME=TestStresscls not found.
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    2
+# UVM_WARNING :    1
+# UVM_ERROR :    0
+# UVM_FATAL :    1
+# ** Report counts by id
+# [BDTYP]     1
+# [INVTST]     1
+# [Questa UVM]     2
+# ** Note: $finish    : C:/questasim64_2025.1_2/win64/../verilog_src/uvm-1.1d/src/base/uvm_report_object.svh(292)
+#    Time: 0 ns  Iteration: 0  Instance: /tb_top
+# End time: 17:18:59 on Feb 16,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 2

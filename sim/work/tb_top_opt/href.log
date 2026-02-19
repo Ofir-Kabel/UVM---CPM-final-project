@@ -1,0 +1,34 @@
+BEGIN 3:OutStreamInf:fast__2:design_work
+    out_valid :  1:tb_top:fast:work
+    out_id :  1:tb_top:fast:work
+    out_payload :  1:tb_top:fast:work
+    out_ready :  1:tb_top:fast:work
+    out_opcode :  1:tb_top:fast:work
+END 
+BEGIN 3:InStreamInf:fast__2:design_work
+    in_opcode :  1:tb_top:fast:work
+    in_valid :  1:tb_top:fast:work
+    in_id :  1:tb_top:fast:work
+    in_payload :  1:tb_top:fast:work
+    in_ready :  1:tb_top:fast:work
+END 
+BEGIN 3:RegCtrlInf:fast__2:design_work
+    write_en :  1:tb_top:fast:work
+    wdata :  1:tb_top:fast:work
+    gnt :  1:tb_top:fast:work
+    addr :  1:tb_top:fast:work
+    rdata :  1:tb_top:fast:work
+    req :  1:tb_top:fast:work
+END 
+BEGIN 3:InStreamInf:fast__1:design_work
+    in_valid :  1:class_pkg:fast:work
+    in_ready :  1:class_pkg:fast:work
+END 
+BEGIN 3:RegCtrlInf:fast__1:design_work
+    write_en :  1:class_pkg:fast:work
+    rdata :  1:class_pkg:fast:work
+    req :  1:class_pkg:fast:work
+    wdata :  1:class_pkg:fast:work
+    gnt :  1:class_pkg:fast:work
+    addr :  1:class_pkg:fast:work
+END 

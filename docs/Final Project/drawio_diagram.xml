@@ -1,0 +1,230 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="28.2.5">
+  <diagram name="UVM Architecture" id="UVM_Diagram_ID">
+    <mxGraphModel dx="1345" dy="678" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="TB_CONT" value="&lt;b&gt;Testbench&lt;/b&gt;" style="swimlane;whiteSpace=wrap;html=1;fillColor=#E5CCFF;strokeColor=#666666;startSize=23;fontStyle=0;rounded=1;arcSize=10;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="40" y="40" width="1080" height="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="HW_GROUP" value="" style="group" parent="TB_CONT" vertex="1" connectable="0">
+          <mxGeometry x="60" y="820" width="960" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="DUT" value="DUT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#424242;strokeColor=#000000;fontColor=#FFFFFF;fontStyle=1;fontSize=16;" parent="HW_GROUP" vertex="1">
+          <mxGeometry x="400" y="111" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="IF_IN" value="MyInInterface" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#fff9c4;strokeColor=#fbc02d;strokeWidth=2;dashed=1;" parent="HW_GROUP" vertex="1">
+          <mxGeometry x="100" y="126" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="IF_OUT" value="MyOutInterface" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#fff9c4;strokeColor=#fbc02d;strokeWidth=2;dashed=1;" parent="HW_GROUP" vertex="1">
+          <mxGeometry x="720" y="126" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="CONN_IN_DUT" style="endArrow=block;endFill=1;endSize=6;html=1;strokeWidth=3;startArrow=none;startFill=0;" parent="HW_GROUP" source="IF_IN" target="DUT" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CONN_OUT_DUT" style="endArrow=block;endFill=1;endSize=6;html=1;strokeWidth=3;startArrow=none;startFill=0;" parent="HW_GROUP" source="DUT" target="IF_OUT" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IF_REG" value="MyRegInterface" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#fff9c4;strokeColor=#fbc02d;strokeWidth=2;dashed=1;" parent="HW_GROUP" vertex="1">
+          <mxGeometry x="410" y="30" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="CONN_REG_DUT" style="endArrow=block;endFill=1;endSize=6;html=1;strokeWidth=3;startArrow=block;startFill=1;" parent="HW_GROUP" source="IF_REG" target="DUT" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TEST_CONT" value="MyTest" style="swimlane;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#01579b;startSize=23;rounded=1;" parent="TB_CONT" vertex="1">
+          <mxGeometry x="40" y="60" width="1000" height="770" as="geometry" />
+        </mxCell>
+        <mxCell id="VSEQ_GRP" value="MyVirtualSequence" style="swimlane;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9e9e9e;dashed=1;startSize=23;" parent="TEST_CONT" vertex="1">
+          <mxGeometry x="270" y="40" width="460" height="100" as="geometry">
+            <mxRectangle x="320" y="40" width="140" height="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SEQ_B" value="BaseSeq" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;" parent="VSEQ_GRP" vertex="1">
+          <mxGeometry x="10" y="40" width="90" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="SEQ_S" value="StressSeq" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;" parent="VSEQ_GRP" vertex="1">
+          <mxGeometry x="120" y="40" width="90" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="SEQ_D" value="DropSeq" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;" parent="VSEQ_GRP" vertex="1">
+          <mxGeometry x="250" y="40" width="90" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="rsbjRUTFge48q2thPJhK-10" value="ConfigSeq" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;" vertex="1" parent="VSEQ_GRP">
+          <mxGeometry x="360" y="40" width="90" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="rsbjRUTFge48q2thPJhK-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="TEST_CONT" source="ECFG" target="ENV_CONT">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="890" y="150" />
+              <mxPoint x="500" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ECFG" value="MyEnvConfig" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#f5f5f5;strokeColor=#9e9e9e;size=15;" parent="TEST_CONT" vertex="1">
+          <mxGeometry x="840" y="50" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ENV_CONT" value="MyEnv" style="swimlane;whiteSpace=wrap;html=1;fillColor=#e0f2f1;strokeColor=#00695c;startSize=23;rounded=1;" parent="TEST_CONT" vertex="1">
+          <mxGeometry x="30" y="170" width="940" height="580" as="geometry" />
+        </mxCell>
+        <mxCell id="AGT_IN" value="MyInAgent" style="swimlane;whiteSpace=wrap;html=1;fillColor=#fff3e0;strokeColor=#e65100;startSize=23;rounded=1;" parent="ENV_CONT" vertex="1">
+          <mxGeometry x="40" y="50" width="220" height="380" as="geometry" />
+        </mxCell>
+        <mxCell id="SQR_IN" value="InSequencer" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;" parent="AGT_IN" vertex="1">
+          <mxGeometry x="40" y="50" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="DRV_IN" value="InDriver" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;" parent="AGT_IN" vertex="1">
+          <mxGeometry x="40" y="150" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="MON_IN" value="InMonitor" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;" parent="AGT_IN" vertex="1">
+          <mxGeometry x="40" y="280" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ACFG_IN" value="InAgentCfg" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=10;fillColor=#e8f5e9;strokeColor=#4caf50;dashed=1;fontSize=10;" parent="AGT_IN" vertex="1">
+          <mxGeometry x="10" y="30" width="60" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="CONN_SQR_DRV_IN" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="AGT_IN" source="SQR_IN" target="DRV_IN" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AGT_OUT" value="MyOutAgent" style="swimlane;whiteSpace=wrap;html=1;fillColor=#fff3e0;strokeColor=#e65100;startSize=23;rounded=1;" parent="ENV_CONT" vertex="1">
+          <mxGeometry x="680" y="50" width="220" height="380" as="geometry" />
+        </mxCell>
+        <mxCell id="SQR_OUT" value="OutSequencer" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;" parent="AGT_OUT" vertex="1">
+          <mxGeometry x="40" y="50" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="DRV_OUT" value="OutDriver" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;" parent="AGT_OUT" vertex="1">
+          <mxGeometry x="40" y="150" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="MON_OUT" value="OutMonitor" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;" parent="AGT_OUT" vertex="1">
+          <mxGeometry x="40" y="280" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ACFG_OUT" value="OutAgentCfg" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=10;fillColor=#e8f5e9;strokeColor=#4caf50;dashed=1;fontSize=10;" parent="AGT_OUT" vertex="1">
+          <mxGeometry x="150" y="30" width="60" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="CONN_SQR_DRV_OUT" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="AGT_OUT" source="SQR_OUT" target="DRV_OUT" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RAL_GRP" value="RAL Model" style="group;" parent="ENV_CONT" vertex="1" connectable="0">
+          <mxGeometry x="380" y="130" width="200" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="RAL_BG" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#9e9e9e;dashed=1;" parent="RAL_GRP" vertex="1">
+          <mxGeometry width="180" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="RAL" value="RAL" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eceff1;strokeColor=#455a64;" parent="RAL_GRP" vertex="1">
+          <mxGeometry x="50" y="15" width="80" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="rsbjRUTFge48q2thPJhK-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="RAL_GRP" source="ADP" target="rsbjRUTFge48q2thPJhK-12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="118" y="180" />
+              <mxPoint x="135" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ADP" value="Adapter" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eceff1;strokeColor=#455a64;" parent="RAL_GRP" vertex="1">
+          <mxGeometry x="35" y="70" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PRD" value="Predictor" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eceff1;strokeColor=#455a64;" parent="RAL_GRP" vertex="1">
+          <mxGeometry x="15" y="150" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CONN_RAL_ADP" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;" parent="RAL_GRP" source="RAL" target="ADP" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CONN_ADP_PRD" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="RAL_GRP" source="PRD" target="ADP" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rsbjRUTFge48q2thPJhK-11" value="RegAgent" style="swimlane;whiteSpace=wrap;html=1;fillColor=#fff3e0;strokeColor=#e65100;startSize=23;rounded=1;" vertex="1" parent="RAL_GRP">
+          <mxGeometry x="-20" y="220" width="220" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="rsbjRUTFge48q2thPJhK-12" value="RegSequencer" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="rsbjRUTFge48q2thPJhK-11">
+          <mxGeometry x="50" y="50" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rsbjRUTFge48q2thPJhK-13" value="RegDriver" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="rsbjRUTFge48q2thPJhK-11">
+          <mxGeometry x="90" y="110" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="rsbjRUTFge48q2thPJhK-14" value="RegMonitor" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="rsbjRUTFge48q2thPJhK-11">
+          <mxGeometry x="10" y="160" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="rsbjRUTFge48q2thPJhK-15" value="RegAgentCfg" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=10;fillColor=#e8f5e9;strokeColor=#4caf50;dashed=1;fontSize=10;" vertex="1" parent="rsbjRUTFge48q2thPJhK-11">
+          <mxGeometry x="10" y="30" width="60" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="rsbjRUTFge48q2thPJhK-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="rsbjRUTFge48q2thPJhK-11" source="rsbjRUTFge48q2thPJhK-12" target="rsbjRUTFge48q2thPJhK-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rsbjRUTFge48q2thPJhK-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="RAL_GRP" source="rsbjRUTFge48q2thPJhK-14" target="PRD">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-50" y="400" />
+              <mxPoint x="-50" y="165" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="REF" value="Reference Model" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f3e5f5;strokeColor=#7b1fa2;" parent="ENV_CONT" vertex="1">
+          <mxGeometry x="300" y="60" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SB" value="Scoreboard" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f3e5f5;strokeColor=#7b1fa2;strokeWidth=2;" parent="ENV_CONT" vertex="1">
+          <mxGeometry x="500" y="60" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="TLM_IN_REF" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="ENV_CONT" source="MON_IN" target="REF" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="355" />
+              <mxPoint x="280" y="90" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TLM_REF_SB" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;" parent="ENV_CONT" source="REF" target="SB" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TLM_OUT_SB" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="ENV_CONT" source="MON_OUT" target="SB" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="660" y="355" />
+              <mxPoint x="660" y="90" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VSEQ_CTRL_IN" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" parent="TEST_CONT" source="VSEQ_GRP" target="SQR_IN" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VSEQ_CTRL_OUT" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="TEST_CONT" source="VSEQ_GRP" target="SQR_OUT" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VIF_DRV_IN" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;entryX=0.375;entryY=0;entryDx=0;entryDy=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" parent="TB_CONT" source="DRV_IN" target="IF_IN" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="185" y="520" />
+              <mxPoint x="130" y="520" />
+              <mxPoint x="130" y="820" />
+              <mxPoint x="213" y="820" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VIF_DRV_OUT" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;entryX=0.625;entryY=0;entryDx=0;entryDy=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" parent="TB_CONT" source="DRV_OUT" target="IF_OUT" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="895" y="520" />
+              <mxPoint x="950" y="520" />
+              <mxPoint x="950" y="820" />
+              <mxPoint x="868" y="820" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VIF_MON_IN" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.625;exitY=0;exitDx=0;exitDy=0;" parent="TB_CONT" source="IF_IN" target="MON_IN" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VIF_MON_OUT" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.375;exitY=0;exitDx=0;exitDy=0;" parent="TB_CONT" source="IF_OUT" target="MON_OUT" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="833" y="740" />
+              <mxPoint x="860" y="740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rsbjRUTFge48q2thPJhK-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.375;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="TB_CONT" source="IF_REG" target="rsbjRUTFge48q2thPJhK-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rsbjRUTFge48q2thPJhK-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.625;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="TB_CONT" source="rsbjRUTFge48q2thPJhK-13" target="IF_REG">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

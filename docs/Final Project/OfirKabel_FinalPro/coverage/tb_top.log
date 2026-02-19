@@ -1,0 +1,1253 @@
+# vsim -classdebug tb_top_opt -voptargs="+acc" -sv_seed 1 -L design_work "+UVM_TESTNAME=TestBase" "+UVM_VERBOSITY=UVM_MEDIUM" "+UVM_NO_RELNOTES" "+UVM_NO_WARNINGS" -c -logfile tb_top.log -wlf tb_top.wlf -do "run -all; quit -f" 
+# Start time: 16:26:15 on Feb 16,2026
+# //  Questa Sim-64
+# //  Version 2025.1_2 win64 Apr  7 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading design_work.InStreamInf(fast)
+# Loading design_work.RegCtrlInf(fast)
+# Loading design_work.OutStreamInf(fast)
+# Loading design_work.top_defs(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading design_work.ral_pkg(fast)
+# Loading work.class_pkg(fast)
+# Loading work.tb_top_sv_unit(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading design_work.InStreamInf_sv_unit(fast)
+# Loading design_work.InStreamInf(fast__2)
+# Loading design_work.OutStreamInf_sv_unit(fast)
+# Loading design_work.OutStreamInf(fast__2)
+# Loading design_work.RegCtrlInf_sv_unit(fast)
+# Loading design_work.RegCtrlInf(fast__2)
+# Loading design_work.cpm(fast)
+# ** Warning: (vsim-8441) Clocking block output m_out_vif.cb_d.out_ready is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /class_pkg::OutputDriver File: ../design/verification/OutputDriver.sv Line: 51
+# ** Warning: (vsim-8441) Clocking block output m_out_vif.cb_d.out_ready is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /class_pkg::OutputDriverStress File: ../design/verification/OutputDriverStress.sv Line: 36
+# Loading C:/questasim64_2025.1_2/uvm-1.1d\win64\uvm_dpi.dll
+# run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0.00 ns: reporter [RNTST] Running test TestBase...
+# UVM_INFO @ 0.00 ns: reporter@@rst_seq [STARTING_SEQ] 
+# 
+# Starting rst_seq sequence...
+# 
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 0.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.status_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 25.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.params_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 55.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.mode_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 85.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.drop_cfg_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 115.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.ctrl_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 145.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.count_in_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 175.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.count_out_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 205.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.dropped_count_reg in map "m_reg_block.default_map"...
+# UVM_INFO ../design/verification/SeqCfg.sv(24) @ 235.00 ns: reporter@@seq_cfg [VSEQ] Reset phase done
+# UVM_INFO ../design/verification/SeqVirtual.sv(54) @ 355.00 ns: reporter@@vseq [VSEQ] Configuration phase done
+# UVM_INFO @ 355.00 ns: reporter@@rst_seq [STARTING_SEQ] 
+# 
+# Starting rst_seq sequence...
+# 
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 355.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.status_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 385.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.params_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 415.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.mode_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 445.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.drop_cfg_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 475.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.ctrl_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 505.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.count_in_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 535.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.count_out_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 565.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.dropped_count_reg in map "m_reg_block.default_map"...
+# UVM_INFO ../design/verification/SeqCfg.sv(24) @ 595.00 ns: reporter@@seq_cfg [VSEQ] Reset phase done
+# UVM_INFO ../design/verification/InputDriver.sv(53) @ 785.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_loading: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @1788                                         
+#   in_valid                     integral     1     'h1                                           
+#   in_ready                     integral     1     'h1                                           
+#   in_id                        integral     4     'h3                                           
+#   in_opcode                    integral     4     'he                                           
+#   in_payload                   integral     16    'h3e6                                         
+#   delay_cycles                 integral     32    'h2                                           
+#   begin_time                   time         64    785.00 ns                                     
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputDriver.sv(66) @ 815.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_transmited: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @1788                                         
+#   in_valid                     integral     1     'h1                                           
+#   in_ready                     integral     1     'h1                                           
+#   in_id                        integral     4     'h3                                           
+#   in_opcode                    integral     4     'he                                           
+#   in_payload                   integral     16    'h3e6                                         
+#   delay_cycles                 integral     32    'h2                                           
+#   begin_time                   time         64    785.00 ns                                     
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputMonitor.sv(68) @ 815.00 ns: uvm_test_top.env.m_in_agent.m_monitor [
+# IN_MON] TXN_sampled: ----------------------------------------
+# Name            Type         Size  Value
+# ----------------------------------------
+# txn             MyStreamTxn  -     @1792
+#   in_valid      integral     1     'h1  
+#   in_ready      integral     1     'h1  
+#   in_id         integral     4     'h3  
+#   in_opcode     integral     4     'he  
+#   in_payload    integral     16    'h3e6
+#   delay_cycles  integral     32    'h0  
+# ----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(81) @ 815.00 ns: uvm_test_top.env.m_scoreboard [SCB] Expected Packet Added. Queue: 1
+# UVM_INFO ../design/verification/OutputMonitor.sv(36) @ 825.00 ns: uvm_test_top.env.m_out_agent.m_monitor [
+# OUT_MON] TXN: ----------------------------------------
+# Name            Type         Size  Value
+# ----------------------------------------
+# txn             MyStreamTxn  -     @1813
+#   in_valid      integral     1     'h1  
+#   in_ready      integral     1     'h1  
+#   in_id         integral     4     'h3  
+#   in_opcode     integral     4     'he  
+#   in_payload    integral     16    'h3e6
+#   delay_cycles  integral     32    'h0  
+# ----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(70) @ 825.00 ns: uvm_test_top.env.m_scoreboard [SCB_Q_DUMP] 
+# 
+# [SCB_DUMP] --- QUEUE BEFORE COMPARISON ---
+# Queue Size: 1
+# +-----+------+--------+--------+
+# | IDX |  ID  | OPCODE | PAYLOAD|
+# +-----+------+--------+--------+
+# |   0 | 0003 |  000e  |  03e6  |
+# +-----+------+--------+--------+
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(140) @ 825.00 ns: uvm_test_top.env.m_scoreboard [SCB_MATCH] Packet Match Successfully!
+# UVM_INFO ../design/verification/InputDriver.sv(53) @ 825.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_loading: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @1809                                         
+#   in_valid                     integral     1     'h0                                           
+#   in_ready                     integral     1     'h0                                           
+#   in_id                        integral     4     'ha                                           
+#   in_opcode                    integral     4     'h4                                           
+#   in_payload                   integral     16    'h10ce                                        
+#   delay_cycles                 integral     32    'h2                                           
+#   begin_time                   time         64    815.00 ns                                     
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputDriver.sv(66) @ 855.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_transmited: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @1809                                         
+#   in_valid                     integral     1     'h0                                           
+#   in_ready                     integral     1     'h0                                           
+#   in_id                        integral     4     'ha                                           
+#   in_opcode                    integral     4     'h4                                           
+#   in_payload                   integral     16    'h10ce                                        
+#   delay_cycles                 integral     32    'h2                                           
+#   begin_time                   time         64    815.00 ns                                     
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputMonitor.sv(68) @ 855.00 ns: uvm_test_top.env.m_in_agent.m_monitor [
+# IN_MON] TXN_sampled: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @1822 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'ha   
+#   in_opcode     integral     4     'h4   
+#   in_payload    integral     16    'h10ce
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(81) @ 855.00 ns: uvm_test_top.env.m_scoreboard [SCB] Expected Packet Added. Queue: 1
+# UVM_INFO ../design/verification/OutputMonitor.sv(36) @ 865.00 ns: uvm_test_top.env.m_out_agent.m_monitor [
+# OUT_MON] TXN: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @1842 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'ha   
+#   in_opcode     integral     4     'h4   
+#   in_payload    integral     16    'h10ce
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(70) @ 865.00 ns: uvm_test_top.env.m_scoreboard [SCB_Q_DUMP] 
+# 
+# [SCB_DUMP] --- QUEUE BEFORE COMPARISON ---
+# Queue Size: 1
+# +-----+------+--------+--------+
+# | IDX |  ID  | OPCODE | PAYLOAD|
+# +-----+------+--------+--------+
+# |   0 | 000a |  0004  |  10ce  |
+# +-----+------+--------+--------+
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(140) @ 865.00 ns: uvm_test_top.env.m_scoreboard [SCB_MATCH] Packet Match Successfully!
+# UVM_INFO ../design/verification/InputDriver.sv(53) @ 865.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_loading: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @1838                                         
+#   in_valid                     integral     1     'h0                                           
+#   in_ready                     integral     1     'h0                                           
+#   in_id                        integral     4     'h8                                           
+#   in_opcode                    integral     4     'h4                                           
+#   in_payload                   integral     16    'h20a3                                        
+#   delay_cycles                 integral     32    'h2                                           
+#   begin_time                   time         64    855.00 ns                                     
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputDriver.sv(66) @ 895.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_transmited: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @1838                                         
+#   in_valid                     integral     1     'h0                                           
+#   in_ready                     integral     1     'h0                                           
+#   in_id                        integral     4     'h8                                           
+#   in_opcode                    integral     4     'h4                                           
+#   in_payload                   integral     16    'h20a3                                        
+#   delay_cycles                 integral     32    'h2                                           
+#   begin_time                   time         64    855.00 ns                                     
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputMonitor.sv(68) @ 895.00 ns: uvm_test_top.env.m_in_agent.m_monitor [
+# IN_MON] TXN_sampled: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @1850 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'h8   
+#   in_opcode     integral     4     'h4   
+#   in_payload    integral     16    'h20a3
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(81) @ 895.00 ns: uvm_test_top.env.m_scoreboard [SCB] Expected Packet Added. Queue: 1
+# UVM_INFO ../design/verification/OutputMonitor.sv(36) @ 905.00 ns: uvm_test_top.env.m_out_agent.m_monitor [
+# OUT_MON] TXN: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @1870 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'h8   
+#   in_opcode     integral     4     'h4   
+#   in_payload    integral     16    'h20a3
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(70) @ 905.00 ns: uvm_test_top.env.m_scoreboard [SCB_Q_DUMP] 
+# 
+# [SCB_DUMP] --- QUEUE BEFORE COMPARISON ---
+# Queue Size: 1
+# +-----+------+--------+--------+
+# | IDX |  ID  | OPCODE | PAYLOAD|
+# +-----+------+--------+--------+
+# |   0 | 0008 |  0004  |  20a3  |
+# +-----+------+--------+--------+
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(140) @ 905.00 ns: uvm_test_top.env.m_scoreboard [SCB_MATCH] Packet Match Successfully!
+# UVM_INFO ../design/verification/InputDriver.sv(53) @ 905.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_loading: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @1866                                         
+#   in_valid                     integral     1     'h0                                           
+#   in_ready                     integral     1     'h1                                           
+#   in_id                        integral     4     'he                                           
+#   in_opcode                    integral     4     'h9                                           
+#   in_payload                   integral     16    'h9152                                        
+#   delay_cycles                 integral     32    'h2                                           
+#   begin_time                   time         64    895.00 ns                                     
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputDriver.sv(66) @ 935.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_transmited: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @1866                                         
+#   in_valid                     integral     1     'h0                                           
+#   in_ready                     integral     1     'h1                                           
+#   in_id                        integral     4     'he                                           
+#   in_opcode                    integral     4     'h9                                           
+#   in_payload                   integral     16    'h9152                                        
+#   delay_cycles                 integral     32    'h2                                           
+#   begin_time                   time         64    895.00 ns                                     
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputMonitor.sv(68) @ 935.00 ns: uvm_test_top.env.m_in_agent.m_monitor [
+# IN_MON] TXN_sampled: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @1878 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'he   
+#   in_opcode     integral     4     'h9   
+#   in_payload    integral     16    'h9152
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(81) @ 935.00 ns: uvm_test_top.env.m_scoreboard [SCB] Expected Packet Added. Queue: 1
+# UVM_INFO ../design/verification/OutputMonitor.sv(36) @ 945.00 ns: uvm_test_top.env.m_out_agent.m_monitor [
+# OUT_MON] TXN: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @1898 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'he   
+#   in_opcode     integral     4     'h9   
+#   in_payload    integral     16    'h9152
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(70) @ 945.00 ns: uvm_test_top.env.m_scoreboard [SCB_Q_DUMP] 
+# 
+# [SCB_DUMP] --- QUEUE BEFORE COMPARISON ---
+# Queue Size: 1
+# +-----+------+--------+--------+
+# | IDX |  ID  | OPCODE | PAYLOAD|
+# +-----+------+--------+--------+
+# |   0 | 000e |  0009  |  9152  |
+# +-----+------+--------+--------+
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(140) @ 945.00 ns: uvm_test_top.env.m_scoreboard [SCB_MATCH] Packet Match Successfully!
+# UVM_INFO ../design/verification/InputDriver.sv(53) @ 945.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_loading: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @1894                                         
+#   in_valid                     integral     1     'h0                                           
+#   in_ready                     integral     1     'h1                                           
+#   in_id                        integral     4     'h1                                           
+#   in_opcode                    integral     4     'ha                                           
+#   in_payload                   integral     16    'hc033                                        
+#   delay_cycles                 integral     32    'h2                                           
+#   begin_time                   time         64    935.00 ns                                     
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputDriver.sv(66) @ 975.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_transmited: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @1894                                         
+#   in_valid                     integral     1     'h0                                           
+#   in_ready                     integral     1     'h1                                           
+#   in_id                        integral     4     'h1                                           
+#   in_opcode                    integral     4     'ha                                           
+#   in_payload                   integral     16    'hc033                                        
+#   delay_cycles                 integral     32    'h2                                           
+#   begin_time                   time         64    935.00 ns                                     
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputMonitor.sv(68) @ 975.00 ns: uvm_test_top.env.m_in_agent.m_monitor [
+# IN_MON] TXN_sampled: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @1906 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'h1   
+#   in_opcode     integral     4     'ha   
+#   in_payload    integral     16    'hc033
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(81) @ 975.00 ns: uvm_test_top.env.m_scoreboard [SCB] Expected Packet Added. Queue: 1
+# UVM_INFO @ 975.00 ns: reporter@@rst_seq [STARTING_SEQ] 
+# 
+# Starting rst_seq sequence...
+# 
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 975.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.status_reg in map "m_reg_block.default_map"...
+# UVM_INFO ../design/verification/OutputMonitor.sv(36) @ 985.00 ns: uvm_test_top.env.m_out_agent.m_monitor [
+# OUT_MON] TXN: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @1938 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'h1   
+#   in_opcode     integral     4     'ha   
+#   in_payload    integral     16    'hc033
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(70) @ 985.00 ns: uvm_test_top.env.m_scoreboard [SCB_Q_DUMP] 
+# 
+# [SCB_DUMP] --- QUEUE BEFORE COMPARISON ---
+# Queue Size: 1
+# +-----+------+--------+--------+
+# | IDX |  ID  | OPCODE | PAYLOAD|
+# +-----+------+--------+--------+
+# |   0 | 0001 |  000a  |  c033  |
+# +-----+------+--------+--------+
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(140) @ 985.00 ns: uvm_test_top.env.m_scoreboard [SCB_MATCH] Packet Match Successfully!
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 1005.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.params_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 1035.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.mode_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 1065.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.drop_cfg_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 1095.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.ctrl_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 1125.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.count_in_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 1155.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.count_out_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 1185.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.dropped_count_reg in map "m_reg_block.default_map"...
+# UVM_INFO ../design/verification/SeqCfg.sv(24) @ 1215.00 ns: reporter@@seq_cfg [VSEQ] Reset phase done
+# UVM_INFO ../design/verification/InputDriver.sv(53) @ 1405.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_loading: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @2192                                         
+#   in_valid                     integral     1     'h1                                           
+#   in_ready                     integral     1     'h0                                           
+#   in_id                        integral     4     'he                                           
+#   in_opcode                    integral     4     'h2                                           
+#   in_payload                   integral     16    'hcb72                                        
+#   delay_cycles                 integral     32    'h3                                           
+#   begin_time                   time         64    1405.00 ns                                    
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputDriver.sv(66) @ 1445.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_transmited: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @2192                                         
+#   in_valid                     integral     1     'h1                                           
+#   in_ready                     integral     1     'h0                                           
+#   in_id                        integral     4     'he                                           
+#   in_opcode                    integral     4     'h2                                           
+#   in_payload                   integral     16    'hcb72                                        
+#   delay_cycles                 integral     32    'h3                                           
+#   begin_time                   time         64    1405.00 ns                                    
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputMonitor.sv(68) @ 1445.00 ns: uvm_test_top.env.m_in_agent.m_monitor [
+# IN_MON] TXN_sampled: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @2196 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'he   
+#   in_opcode     integral     4     'h2   
+#   in_payload    integral     16    'hcb72
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(81) @ 1445.00 ns: uvm_test_top.env.m_scoreboard [SCB] Expected Packet Added. Queue: 1
+# UVM_INFO ../design/verification/InputDriver.sv(53) @ 1455.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_loading: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @2212                                         
+#   in_valid                     integral     1     'h0                                           
+#   in_ready                     integral     1     'h0                                           
+#   in_id                        integral     4     'hd                                           
+#   in_opcode                    integral     4     'h0                                           
+#   in_payload                   integral     16    'h47de                                        
+#   delay_cycles                 integral     32    'h3                                           
+#   begin_time                   time         64    1445.00 ns                                    
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/OutputMonitor.sv(36) @ 1475.00 ns: uvm_test_top.env.m_out_agent.m_monitor [
+# OUT_MON] TXN: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @2216 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'he   
+#   in_opcode     integral     4     'h2   
+#   in_payload    integral     16    'hcb73
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(70) @ 1475.00 ns: uvm_test_top.env.m_scoreboard [SCB_Q_DUMP] 
+# 
+# [SCB_DUMP] --- QUEUE BEFORE COMPARISON ---
+# Queue Size: 1
+# +-----+------+--------+--------+
+# | IDX |  ID  | OPCODE | PAYLOAD|
+# +-----+------+--------+--------+
+# |   0 | 000e |  0002  |  cb73  |
+# +-----+------+--------+--------+
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(140) @ 1475.00 ns: uvm_test_top.env.m_scoreboard [SCB_MATCH] Packet Match Successfully!
+# UVM_INFO ../design/verification/InputDriver.sv(66) @ 1495.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_transmited: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @2212                                         
+#   in_valid                     integral     1     'h0                                           
+#   in_ready                     integral     1     'h0                                           
+#   in_id                        integral     4     'hd                                           
+#   in_opcode                    integral     4     'h0                                           
+#   in_payload                   integral     16    'h47de                                        
+#   delay_cycles                 integral     32    'h3                                           
+#   begin_time                   time         64    1445.00 ns                                    
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputMonitor.sv(68) @ 1495.00 ns: uvm_test_top.env.m_in_agent.m_monitor [
+# IN_MON] TXN_sampled: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @2224 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'hd   
+#   in_opcode     integral     4     'h0   
+#   in_payload    integral     16    'h47de
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(81) @ 1495.00 ns: uvm_test_top.env.m_scoreboard [SCB] Expected Packet Added. Queue: 1
+# UVM_INFO ../design/verification/InputDriver.sv(53) @ 1505.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_loading: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @2240                                         
+#   in_valid                     integral     1     'h0                                           
+#   in_ready                     integral     1     'h0                                           
+#   in_id                        integral     4     'hc                                           
+#   in_opcode                    integral     4     'h7                                           
+#   in_payload                   integral     16    'hff64                                        
+#   delay_cycles                 integral     32    'h3                                           
+#   begin_time                   time         64    1495.00 ns                                    
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/OutputMonitor.sv(36) @ 1525.00 ns: uvm_test_top.env.m_out_agent.m_monitor [
+# OUT_MON] TXN: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @2244 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'hd   
+#   in_opcode     integral     4     'h0   
+#   in_payload    integral     16    'h47df
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(70) @ 1525.00 ns: uvm_test_top.env.m_scoreboard [SCB_Q_DUMP] 
+# 
+# [SCB_DUMP] --- QUEUE BEFORE COMPARISON ---
+# Queue Size: 1
+# +-----+------+--------+--------+
+# | IDX |  ID  | OPCODE | PAYLOAD|
+# +-----+------+--------+--------+
+# |   0 | 000d |  0000  |  47df  |
+# +-----+------+--------+--------+
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(140) @ 1525.00 ns: uvm_test_top.env.m_scoreboard [SCB_MATCH] Packet Match Successfully!
+# UVM_INFO ../design/verification/InputDriver.sv(66) @ 1545.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_transmited: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @2240                                         
+#   in_valid                     integral     1     'h0                                           
+#   in_ready                     integral     1     'h0                                           
+#   in_id                        integral     4     'hc                                           
+#   in_opcode                    integral     4     'h7                                           
+#   in_payload                   integral     16    'hff64                                        
+#   delay_cycles                 integral     32    'h3                                           
+#   begin_time                   time         64    1495.00 ns                                    
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputMonitor.sv(68) @ 1545.00 ns: uvm_test_top.env.m_in_agent.m_monitor [
+# IN_MON] TXN_sampled: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @2252 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'hc   
+#   in_opcode     integral     4     'h7   
+#   in_payload    integral     16    'hff64
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(81) @ 1545.00 ns: uvm_test_top.env.m_scoreboard [SCB] Expected Packet Added. Queue: 1
+# UVM_INFO ../design/verification/InputDriver.sv(53) @ 1555.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_loading: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @2268                                         
+#   in_valid                     integral     1     'h1                                           
+#   in_ready                     integral     1     'h1                                           
+#   in_id                        integral     4     'h5                                           
+#   in_opcode                    integral     4     'hb                                           
+#   in_payload                   integral     16    'ha5d3                                        
+#   delay_cycles                 integral     32    'h3                                           
+#   begin_time                   time         64    1545.00 ns                                    
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/OutputMonitor.sv(36) @ 1575.00 ns: uvm_test_top.env.m_out_agent.m_monitor [
+# OUT_MON] TXN: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @2272 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'hc   
+#   in_opcode     integral     4     'h7   
+#   in_payload    integral     16    'hff65
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(70) @ 1575.00 ns: uvm_test_top.env.m_scoreboard [SCB_Q_DUMP] 
+# 
+# [SCB_DUMP] --- QUEUE BEFORE COMPARISON ---
+# Queue Size: 1
+# +-----+------+--------+--------+
+# | IDX |  ID  | OPCODE | PAYLOAD|
+# +-----+------+--------+--------+
+# |   0 | 000c |  0007  |  ff65  |
+# +-----+------+--------+--------+
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(140) @ 1575.00 ns: uvm_test_top.env.m_scoreboard [SCB_MATCH] Packet Match Successfully!
+# UVM_INFO ../design/verification/InputDriver.sv(66) @ 1595.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_transmited: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @2268                                         
+#   in_valid                     integral     1     'h1                                           
+#   in_ready                     integral     1     'h1                                           
+#   in_id                        integral     4     'h5                                           
+#   in_opcode                    integral     4     'hb                                           
+#   in_payload                   integral     16    'ha5d3                                        
+#   delay_cycles                 integral     32    'h3                                           
+#   begin_time                   time         64    1545.00 ns                                    
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputMonitor.sv(68) @ 1595.00 ns: uvm_test_top.env.m_in_agent.m_monitor [
+# IN_MON] TXN_sampled: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @2280 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'h5   
+#   in_opcode     integral     4     'hb   
+#   in_payload    integral     16    'ha5d3
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(81) @ 1595.00 ns: uvm_test_top.env.m_scoreboard [SCB] Expected Packet Added. Queue: 1
+# UVM_INFO ../design/verification/InputDriver.sv(53) @ 1605.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_loading: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @2296                                         
+#   in_valid                     integral     1     'h0                                           
+#   in_ready                     integral     1     'h1                                           
+#   in_id                        integral     4     'h5                                           
+#   in_opcode                    integral     4     'h6                                           
+#   in_payload                   integral     16    'h41b3                                        
+#   delay_cycles                 integral     32    'h3                                           
+#   begin_time                   time         64    1595.00 ns                                    
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/OutputMonitor.sv(36) @ 1625.00 ns: uvm_test_top.env.m_out_agent.m_monitor [
+# OUT_MON] TXN: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @2300 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'h5   
+#   in_opcode     integral     4     'hb   
+#   in_payload    integral     16    'ha5d4
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(70) @ 1625.00 ns: uvm_test_top.env.m_scoreboard [SCB_Q_DUMP] 
+# 
+# [SCB_DUMP] --- QUEUE BEFORE COMPARISON ---
+# Queue Size: 1
+# +-----+------+--------+--------+
+# | IDX |  ID  | OPCODE | PAYLOAD|
+# +-----+------+--------+--------+
+# |   0 | 0005 |  000b  |  a5d4  |
+# +-----+------+--------+--------+
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(140) @ 1625.00 ns: uvm_test_top.env.m_scoreboard [SCB_MATCH] Packet Match Successfully!
+# UVM_INFO ../design/verification/InputDriver.sv(66) @ 1645.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_transmited: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @2296                                         
+#   in_valid                     integral     1     'h0                                           
+#   in_ready                     integral     1     'h1                                           
+#   in_id                        integral     4     'h5                                           
+#   in_opcode                    integral     4     'h6                                           
+#   in_payload                   integral     16    'h41b3                                        
+#   delay_cycles                 integral     32    'h3                                           
+#   begin_time                   time         64    1595.00 ns                                    
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputMonitor.sv(68) @ 1645.00 ns: uvm_test_top.env.m_in_agent.m_monitor [
+# IN_MON] TXN_sampled: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @2308 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'h5   
+#   in_opcode     integral     4     'h6   
+#   in_payload    integral     16    'h41b3
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(81) @ 1645.00 ns: uvm_test_top.env.m_scoreboard [SCB] Expected Packet Added. Queue: 1
+# UVM_INFO @ 1645.00 ns: reporter@@rst_seq [STARTING_SEQ] 
+# 
+# Starting rst_seq sequence...
+# 
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 1645.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.status_reg in map "m_reg_block.default_map"...
+# UVM_INFO ../design/verification/OutputMonitor.sv(36) @ 1675.00 ns: uvm_test_top.env.m_out_agent.m_monitor [
+# OUT_MON] TXN: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @2348 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'h5   
+#   in_opcode     integral     4     'h6   
+#   in_payload    integral     16    'h41b4
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(70) @ 1675.00 ns: uvm_test_top.env.m_scoreboard [SCB_Q_DUMP] 
+# 
+# [SCB_DUMP] --- QUEUE BEFORE COMPARISON ---
+# Queue Size: 1
+# +-----+------+--------+--------+
+# | IDX |  ID  | OPCODE | PAYLOAD|
+# +-----+------+--------+--------+
+# |   0 | 0005 |  0006  |  41b4  |
+# +-----+------+--------+--------+
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(140) @ 1675.00 ns: uvm_test_top.env.m_scoreboard [SCB_MATCH] Packet Match Successfully!
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 1675.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.params_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 1705.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.mode_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 1735.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.drop_cfg_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 1765.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.ctrl_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 1795.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.count_in_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 1825.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.count_out_reg in map "m_reg_block.default_map"...
+# UVM_INFO verilog_src/uvm-1.1d/src/reg/sequences/uvm_reg_hw_reset_seq.svh(113) @ 1855.00 ns: reporter@@rst_seq [uvm_reg_hw_reset_seq] Verifying reset value of register m_reg_block.dropped_count_reg in map "m_reg_block.default_map"...
+# UVM_INFO ../design/verification/SeqCfg.sv(24) @ 1885.00 ns: reporter@@seq_cfg [VSEQ] Reset phase done
+# UVM_INFO ../design/verification/InputDriver.sv(53) @ 2075.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_loading: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @2594                                         
+#   in_valid                     integral     1     'h0                                           
+#   in_ready                     integral     1     'h0                                           
+#   in_id                        integral     4     'h8                                           
+#   in_opcode                    integral     4     'h8                                           
+#   in_payload                   integral     16    'h7e0a                                        
+#   delay_cycles                 integral     32    'h0                                           
+#   begin_time                   time         64    2075.00 ns                                    
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputDriver.sv(66) @ 2085.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_transmited: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @2594                                         
+#   in_valid                     integral     1     'h0                                           
+#   in_ready                     integral     1     'h0                                           
+#   in_id                        integral     4     'h8                                           
+#   in_opcode                    integral     4     'h8                                           
+#   in_payload                   integral     16    'h7e0a                                        
+#   delay_cycles                 integral     32    'h0                                           
+#   begin_time                   time         64    2075.00 ns                                    
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputMonitor.sv(68) @ 2085.00 ns: uvm_test_top.env.m_in_agent.m_monitor [
+# IN_MON] TXN_sampled: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @2598 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'h8   
+#   in_opcode     integral     4     'h8   
+#   in_payload    integral     16    'h7e0a
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(81) @ 2085.00 ns: uvm_test_top.env.m_scoreboard [SCB] Expected Packet Added. Queue: 1
+# UVM_INFO ../design/verification/InputDriver.sv(53) @ 2095.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_loading: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @2614                                         
+#   in_valid                     integral     1     'h1                                           
+#   in_ready                     integral     1     'h1                                           
+#   in_id                        integral     4     'h4                                           
+#   in_opcode                    integral     4     'h3                                           
+#   in_payload                   integral     16    'h336d                                        
+#   delay_cycles                 integral     32    'h0                                           
+#   begin_time                   time         64    2085.00 ns                                    
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputDriver.sv(66) @ 2105.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_transmited: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @2614                                         
+#   in_valid                     integral     1     'h1                                           
+#   in_ready                     integral     1     'h1                                           
+#   in_id                        integral     4     'h4                                           
+#   in_opcode                    integral     4     'h3                                           
+#   in_payload                   integral     16    'h336d                                        
+#   delay_cycles                 integral     32    'h0                                           
+#   begin_time                   time         64    2085.00 ns                                    
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputMonitor.sv(68) @ 2105.00 ns: uvm_test_top.env.m_in_agent.m_monitor [
+# IN_MON] TXN_sampled: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @2618 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'h4   
+#   in_opcode     integral     4     'h3   
+#   in_payload    integral     16    'h336d
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(81) @ 2105.00 ns: uvm_test_top.env.m_scoreboard [SCB] Expected Packet Added. Queue: 2
+# UVM_INFO ../design/verification/OutputMonitor.sv(36) @ 2115.00 ns: uvm_test_top.env.m_out_agent.m_monitor [
+# OUT_MON] TXN: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @2638 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'h8   
+#   in_opcode     integral     4     'h8   
+#   in_payload    integral     16    'h7e0b
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(70) @ 2115.00 ns: uvm_test_top.env.m_scoreboard [SCB_Q_DUMP] 
+# 
+# [SCB_DUMP] --- QUEUE BEFORE COMPARISON ---
+# Queue Size: 2
+# +-----+------+--------+--------+
+# | IDX |  ID  | OPCODE | PAYLOAD|
+# +-----+------+--------+--------+
+# |   0 | 0008 |  0008  |  7e0b  |
+# |   1 | 0004 |  0003  |  336e  |
+# +-----+------+--------+--------+
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(140) @ 2115.00 ns: uvm_test_top.env.m_scoreboard [SCB_MATCH] Packet Match Successfully!
+# UVM_INFO ../design/verification/InputDriver.sv(53) @ 2115.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_loading: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @2634                                         
+#   in_valid                     integral     1     'h1                                           
+#   in_ready                     integral     1     'h0                                           
+#   in_id                        integral     4     'he                                           
+#   in_opcode                    integral     4     'hd                                           
+#   in_payload                   integral     16    'hd0f3                                        
+#   delay_cycles                 integral     32    'h0                                           
+#   begin_time                   time         64    2105.00 ns                                    
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputDriver.sv(66) @ 2125.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_transmited: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @2634                                         
+#   in_valid                     integral     1     'h1                                           
+#   in_ready                     integral     1     'h0                                           
+#   in_id                        integral     4     'he                                           
+#   in_opcode                    integral     4     'hd                                           
+#   in_payload                   integral     16    'hd0f3                                        
+#   delay_cycles                 integral     32    'h0                                           
+#   begin_time                   time         64    2105.00 ns                                    
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputMonitor.sv(68) @ 2125.00 ns: uvm_test_top.env.m_in_agent.m_monitor [
+# IN_MON] TXN_sampled: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @2646 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'he   
+#   in_opcode     integral     4     'hd   
+#   in_payload    integral     16    'hd0f3
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(81) @ 2125.00 ns: uvm_test_top.env.m_scoreboard [SCB] Expected Packet Added. Queue: 2
+# UVM_INFO ../design/verification/InputDriver.sv(53) @ 2135.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_loading: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @2662                                         
+#   in_valid                     integral     1     'h1                                           
+#   in_ready                     integral     1     'h0                                           
+#   in_id                        integral     4     'hb                                           
+#   in_opcode                    integral     4     'hc                                           
+#   in_payload                   integral     16    'h7266                                        
+#   delay_cycles                 integral     32    'h0                                           
+#   begin_time                   time         64    2125.00 ns                                    
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/OutputMonitor.sv(36) @ 2155.00 ns: uvm_test_top.env.m_out_agent.m_monitor [
+# OUT_MON] TXN: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @2666 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'h4   
+#   in_opcode     integral     4     'h3   
+#   in_payload    integral     16    'h336e
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(70) @ 2155.00 ns: uvm_test_top.env.m_scoreboard [SCB_Q_DUMP] 
+# 
+# [SCB_DUMP] --- QUEUE BEFORE COMPARISON ---
+# Queue Size: 2
+# +-----+------+--------+--------+
+# | IDX |  ID  | OPCODE | PAYLOAD|
+# +-----+------+--------+--------+
+# |   0 | 0004 |  0003  |  336e  |
+# |   1 | 000e |  000d  |  d0f4  |
+# +-----+------+--------+--------+
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(140) @ 2155.00 ns: uvm_test_top.env.m_scoreboard [SCB_MATCH] Packet Match Successfully!
+# UVM_INFO ../design/verification/InputDriver.sv(66) @ 2165.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_transmited: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @2662                                         
+#   in_valid                     integral     1     'h1                                           
+#   in_ready                     integral     1     'h0                                           
+#   in_id                        integral     4     'hb                                           
+#   in_opcode                    integral     4     'hc                                           
+#   in_payload                   integral     16    'h7266                                        
+#   delay_cycles                 integral     32    'h0                                           
+#   begin_time                   time         64    2125.00 ns                                    
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputMonitor.sv(68) @ 2165.00 ns: uvm_test_top.env.m_in_agent.m_monitor [
+# IN_MON] TXN_sampled: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @2674 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'hb   
+#   in_opcode     integral     4     'hc   
+#   in_payload    integral     16    'h7266
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(81) @ 2165.00 ns: uvm_test_top.env.m_scoreboard [SCB] Expected Packet Added. Queue: 2
+# UVM_INFO ../design/verification/InputDriver.sv(53) @ 2175.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_loading: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @2690                                         
+#   in_valid                     integral     1     'h0                                           
+#   in_ready                     integral     1     'h0                                           
+#   in_id                        integral     4     'h0                                           
+#   in_opcode                    integral     4     'h4                                           
+#   in_payload                   integral     16    'h697a                                        
+#   delay_cycles                 integral     32    'h0                                           
+#   begin_time                   time         64    2165.00 ns                                    
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/OutputMonitor.sv(36) @ 2195.00 ns: uvm_test_top.env.m_out_agent.m_monitor [
+# OUT_MON] TXN: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @2694 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'he   
+#   in_opcode     integral     4     'hd   
+#   in_payload    integral     16    'hd0f4
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(70) @ 2195.00 ns: uvm_test_top.env.m_scoreboard [SCB_Q_DUMP] 
+# 
+# [SCB_DUMP] --- QUEUE BEFORE COMPARISON ---
+# Queue Size: 2
+# +-----+------+--------+--------+
+# | IDX |  ID  | OPCODE | PAYLOAD|
+# +-----+------+--------+--------+
+# |   0 | 000e |  000d  |  d0f4  |
+# |   1 | 000b |  000c  |  7267  |
+# +-----+------+--------+--------+
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(140) @ 2195.00 ns: uvm_test_top.env.m_scoreboard [SCB_MATCH] Packet Match Successfully!
+# UVM_INFO ../design/verification/InputDriver.sv(66) @ 2205.00 ns: uvm_test_top.env.m_in_agent.m_driver [
+# IN_DRV] TXN_transmited: ------------------------------------------------------------------------------------------------
+# Name                           Type         Size  Value                                         
+# ------------------------------------------------------------------------------------------------
+# pkt                            MyStreamTxn  -     @2690                                         
+#   in_valid                     integral     1     'h0                                           
+#   in_ready                     integral     1     'h0                                           
+#   in_id                        integral     4     'h0                                           
+#   in_opcode                    integral     4     'h4                                           
+#   in_payload                   integral     16    'h697a                                        
+#   delay_cycles                 integral     32    'h0                                           
+#   begin_time                   time         64    2165.00 ns                                    
+#   depth                        int          32    'd2                                           
+#   parent sequence (name)       string       6     seq_in                                        
+#   parent sequence (full name)  string       46    uvm_test_top.env.m_in_agent.m_sequencer.seq_in
+#   sequencer                    string       39    uvm_test_top.env.m_in_agent.m_sequencer       
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../design/verification/InputMonitor.sv(68) @ 2205.00 ns: uvm_test_top.env.m_in_agent.m_monitor [
+# IN_MON] TXN_sampled: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @2702 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'h0   
+#   in_opcode     integral     4     'h4   
+#   in_payload    integral     16    'h697a
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(81) @ 2205.00 ns: uvm_test_top.env.m_scoreboard [SCB] Expected Packet Added. Queue: 2
+# UVM_INFO ../design/verification/OutputMonitor.sv(36) @ 2235.00 ns: uvm_test_top.env.m_out_agent.m_monitor [
+# OUT_MON] TXN: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @2718 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'hb   
+#   in_opcode     integral     4     'hc   
+#   in_payload    integral     16    'h7267
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(70) @ 2235.00 ns: uvm_test_top.env.m_scoreboard [SCB_Q_DUMP] 
+# 
+# [SCB_DUMP] --- QUEUE BEFORE COMPARISON ---
+# Queue Size: 2
+# +-----+------+--------+--------+
+# | IDX |  ID  | OPCODE | PAYLOAD|
+# +-----+------+--------+--------+
+# |   0 | 000b |  000c  |  7267  |
+# |   1 | 0000 |  0004  |  697b  |
+# +-----+------+--------+--------+
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(140) @ 2235.00 ns: uvm_test_top.env.m_scoreboard [SCB_MATCH] Packet Match Successfully!
+# UVM_INFO ../design/verification/OutputMonitor.sv(36) @ 2275.00 ns: uvm_test_top.env.m_out_agent.m_monitor [
+# OUT_MON] TXN: -----------------------------------------
+# Name            Type         Size  Value 
+# -----------------------------------------
+# txn             MyStreamTxn  -     @2726 
+#   in_valid      integral     1     'h1   
+#   in_ready      integral     1     'h1   
+#   in_id         integral     4     'h0   
+#   in_opcode     integral     4     'h4   
+#   in_payload    integral     16    'h697b
+#   delay_cycles  integral     32    'h0   
+# -----------------------------------------
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(70) @ 2275.00 ns: uvm_test_top.env.m_scoreboard [SCB_Q_DUMP] 
+# 
+# [SCB_DUMP] --- QUEUE BEFORE COMPARISON ---
+# Queue Size: 1
+# +-----+------+--------+--------+
+# | IDX |  ID  | OPCODE | PAYLOAD|
+# +-----+------+--------+--------+
+# |   0 | 0000 |  0004  |  697b  |
+# +-----+------+--------+--------+
+# 
+# UVM_INFO ../design/verification/MyScoreboard.sv(140) @ 2275.00 ns: uvm_test_top.env.m_scoreboard [SCB_MATCH] Packet Match Successfully!
+# UVM_INFO ../design/verification/SeqVirtual.sv(110) @ 2535.00 ns: reporter@@vseq [VSEQ] Traffic phase done
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 2535.00 ns: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../design/verification/MyScoreboard.sv(167) @ 2535.00 ns: uvm_test_top.env.m_scoreboard [SCB_CHECK] Starting Counter Verification...
+# UVM_INFO ../design/verification/MyScoreboard.sv(201) @ 2535.00 ns: uvm_test_top.env.m_scoreboard [SCB_CNT] SCB DUT Verified! Out(15) + Drop(0) == In(15)
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  153
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [
+# IN_DRV]    30
+# [
+# IN_MON]    15
+# [
+# OUT_MON]    15
+# [Questa UVM]     2
+# [RNTST]     1
+# [SCB]    15
+# [SCB_CHECK]     1
+# [SCB_CNT]     1
+# [SCB_MATCH]    15
+# [SCB_Q_DUMP]    15
+# [STARTING_SEQ]     4
+# [TEST_DONE]     1
+# [VSEQ]     6
+# [uvm_reg_hw_reset_seq]    32
+# ** Note: $finish    : C:/questasim64_2025.1_2/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 2535 ns  Iteration: 59  Instance: /tb_top
+# End time: 16:26:17 on Feb 16,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 2
