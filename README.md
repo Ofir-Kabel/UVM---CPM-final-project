@@ -37,7 +37,7 @@ This project implements a SystemVerilog-based verification environment for the C
 - **Callbacks**: `SmartInjectionCallback.sv` - Injects faults.
 - **Tests**: Base (nominal), Stress (backpressure), Drop (faults).
 
-![UVM structure](docs/Final Project/OfirKabel_FinalPro/Fixing_FinProModel.png)
+![UVM structure](docs/Final%20Project/OfirKabel_FinalPro/Fixing_FinProModel.png)
 
 ## Verification Plan (VPlan) Summary
 - **Scope**: Functional verification of modes, drops, latencies, ordering.
