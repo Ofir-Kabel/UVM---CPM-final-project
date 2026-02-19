@@ -23,7 +23,7 @@ This project implements a SystemVerilog-based verification environment for the C
 - Register configs/resets.
 - Invariants (IN = OUT + DROPPED).
 
-![VPlan](Vplan_flow_diagram.png)
+![VPlan](docs/Final Project/OfirKabel_FinalPro/Vplan_flow_diagram.png)
 
 ## UVM Components
 - **Transactions**: `MyStreamTxn.sv` (packets), `MyRegTxn.sv` (reg bus).
@@ -37,7 +37,7 @@ This project implements a SystemVerilog-based verification environment for the C
 - **Callbacks**: `SmartInjectionCallback.sv` - Injects faults.
 - **Tests**: Base (nominal), Stress (backpressure), Drop (faults).
 
-![UVM structure](Fixing_FinProModel.png)
+![UVM structure](docs/Final Project/OfirKabel_FinalPro/Fixing_FinProModel.png)
 
 ## Verification Plan (VPlan) Summary
 - **Scope**: Functional verification of modes, drops, latencies, ordering.
