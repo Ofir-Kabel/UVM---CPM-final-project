@@ -23,6 +23,8 @@ This project implements a SystemVerilog-based verification environment for the C
 - Register configs/resets.
 - Invariants (IN = OUT + DROPPED).
 
+![VPlan](Vplan_flow_diagram.png)
+
 ## UVM Components
 - **Transactions**: `MyStreamTxn.sv` (packets), `MyRegTxn.sv` (reg bus).
 - **Agents**: Input/Output for streams; Reg for bus.
@@ -34,6 +36,8 @@ This project implements a SystemVerilog-based verification environment for the C
 - **RAL**: `ral_pkg.sv` - Models registers; adapter/predictor for bus integration.
 - **Callbacks**: `SmartInjectionCallback.sv` - Injects faults.
 - **Tests**: Base (nominal), Stress (backpressure), Drop (faults).
+
+![UVM structure](Fixing_FinProModel.png)
 
 ## Verification Plan (VPlan) Summary
 - **Scope**: Functional verification of modes, drops, latencies, ordering.
